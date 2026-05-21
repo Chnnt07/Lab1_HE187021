@@ -1,0 +1,180 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 7. Styles cho chế độ Light/Dark */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.light-mode {
+  background-color: #e6f0fa; /* Màu nền xanh nhạt giống demo */
+}
+
+.dark-mode {
+  background-color: #1a1a1a;
+}
+
+/* 9. Styling cho Card */
+.profile-card {
+  background-color: white;
+  width: 350px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover animation */
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.dark-mode .profile-card {
+  background-color: #2c2c2c;
+  color: #f0f0f0;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Avatar & Text */
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: #c00000; /* Màu đỏ đô như demo */
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.dark-mode .name {
+  color: #ff6b6b;
+}
+
+.info {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* Hobbies */
+.hobbies-section {
+  margin: 20px 0;
+}
+
+.hobbies-section h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.hobbies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hobby-pill {
+  background-color: #dbe4f0;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.dark-mode .hobby-pill {
+  background-color: #444;
+  color: #e0e0e0;
+}
+
+/* Trạng thái Online/Offline */
+.status-section {
+  margin: 15px 0;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.online {
+  background-color: #00d26a;
+  box-shadow: 0 0 5px #00d26a;
+}
+
+.offline {
+  background-color: #a0a0a0;
+}
+
+/* Nút bấm (Buttons) */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s, transform 0.1s;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-blue {
+  background-color: #007bff;
+}
+
+.btn-like {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  padding: 10px 25px;
+  font-size: 14px;
+}
+
+.like-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.like-count {
+  font-size: 13px;
+  color: #666;
+}
+
+.dark-mode .like-count {
+  color: #aaa;
+}
