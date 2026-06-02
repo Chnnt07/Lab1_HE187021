@@ -1,4 +1,4 @@
-/* Reset cơ bản */
+
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* 7. Styles cho chế độ Light/Dark */
+/* Styles cho chế độ Light/Dark */
 .app-wrapper {
   min-height: 100vh;
   display: flex;
@@ -16,14 +16,13 @@
 }
 
 .light-mode {
-  background-color: #e6f0fa; /* Màu nền xanh nhạt giống demo */
+  background-color: #e6f0fa; 
 }
 
 .dark-mode {
   background-color: #1a1a1a;
 }
 
-/* 9. Styling cho Card */
 .profile-card {
   background-color: white;
   width: 350px;
@@ -34,7 +33,7 @@
   transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Card hover animation */
+
 .profile-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
@@ -56,7 +55,7 @@
 }
 
 .name {
-  color: #c00000; /* Màu đỏ đô như demo */
+  color: #c00000;
   font-size: 28px;
   margin-bottom: 10px;
 }
@@ -100,7 +99,6 @@
   color: #e0e0e0;
 }
 
-/* Trạng thái Online/Offline */
 .status-section {
   margin: 15px 0;
   font-size: 15px;
@@ -126,7 +124,7 @@
   background-color: #a0a0a0;
 }
 
-/* Nút bấm (Buttons) */
+
 .action-buttons {
   display: flex;
   justify-content: center;
